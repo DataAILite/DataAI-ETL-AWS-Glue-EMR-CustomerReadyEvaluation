@@ -1,0 +1,19 @@
+{
+    "provider":  "Yanbor LLC",
+    "product":  "AWS Glue / EMR",
+    "repository":  "DataAILite/DataAI-ETL-AWS-Glue-EMR-CustomerReadyEvaluation",
+    "visibility":  "public",
+    "status":  "customer-ready-evaluation",
+    "evaluationLimit":  "less than 32 consecutive calendar days",
+    "productionAuthorized":  false,
+    "package":  "DataAI_ETL_AWS_Evaluation.zip",
+    "size":  2243133,
+    "sha256":  "81235dc9475947c62e43eb96d9ad9ce6db298d9414f3655b9cbb470cf97e4245",
+    "entries":  21,
+    "runtimeBaseline":  {
+                            "java":  "17",
+                            "spark":  "3.5.0",
+                            "scalaBinary":  "2.12"
+                        },
+    "sourceCatalog":  "https://oureports.net/OUReports/DataAIETLmarkets.html"
+}
