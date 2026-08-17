@@ -25,7 +25,7 @@
 </head>
 <body>
 <main>
-    <p class="top-links"><a href="../README.md">&larr; Back to DataAI ETL markets</a><a href="../README.md">All installation guides</a></p>
+    <p class="top-links"><a href="../../../DataAIETLmarkets.html">&larr; Back to DataAI ETL markets</a><a href="index.html">All installation guides</a></p>
     <article class="card">
         <h1>DataAI ETL AWS Glue / EMR - Customer-Ready Evaluation</h1>
         <div class="meta">
@@ -33,7 +33,7 @@
             <p><strong>Distribution:</strong> Customer-ready evaluation</p>
             <p><strong>Source:</strong> <code>DataAI_ETL_AWS_Evaluation/docs/INSTALLATION_AND_USAGE.md</code> inside <code>DataAI_ETL_AWS_Evaluation.zip</code></p>
             <p><strong>Package SHA-256:</strong> <code>81235dc9475947c62e43eb96d9ad9ce6db298d9414f3655b9cbb470cf97e4245</code></p>
-            <p><a href="../downloads/DataAI_ETL_AWS_Evaluation.zip">Download customer-ready package</a> | <a href="../downloads/DataAI_ETL_AWS_Evaluation.zip.sha256">Download checksum</a> | <a href="EVALUATION_LICENSE.html">Read the evaluation license</a></p>
+            <p><a href="../../../DownloadDataAIETL.aspx?channel=evaluation-customer-ready&amp;file=DataAI_ETL_AWS_Evaluation.zip">Download customer-ready package</a> | <a href="../../../DownloadDataAIETL.aspx?channel=evaluation-customer-ready&amp;file=DataAI_ETL_AWS_Evaluation.zip.sha256">Download checksum</a> | <a href="../licenses/aws-glue-emr.html">Read the evaluation license</a></p>
         </div>
         <p class="notice"><strong>Start here:</strong> Download one customer-ready ZIP. It already contains the DataAI libraries, product assets, documentation, samples, licenses, internal checksums, and local verification files for this integration. Spark, Hadoop, vendor products, and proprietary drivers remain customer-provided.</p>
         <h2>AWS Glue / EMR: Customer Evaluation Installation and Usage</h2>
@@ -44,6 +44,8 @@
 <ol><li>Review LICENSE.md and run smoke-test\run-smoke-test.ps1.</li><li>Upload the DataAI JARs to a private S3 location and grant the job identity read-only artifact access.</li><li>Attach the JARs to the selected Glue, EMR, or EMR Serverless Spark job.</li><li>Run only against isolated evaluation sources and customer-selected outputs.</li><li>Verify IAM, networking, catalog, Spark/Scala compatibility, output rows, and matrix convergence on the exact AWS runtime.</li></ol>
 <h3>Evaluation boundary</h3>
 <ul><li>Use only fictional or approved non-production data.</li><li>Review <code>LICENSE.md</code>; the standard evaluation is less than 32 consecutive calendar days.</li><li>DataAI software is provided AS IS, with no obligations except those expressly accepted in a signed commercial agreement or order form.</li><li>Spark, Hadoop, cloud platforms, BI tools, orchestration products, and vendor drivers remain customer-provided and governed by their respective terms.</li><li>A successful local smoke test validates the delivered DataAI artifacts. It does not claim certification on the customer&#x27;s external platform.</li></ul>
+<h3>JAR installation boundary</h3>
+<p>The evaluation ZIP contains evaluation-licensed DataAI Spark JARs. Uploading them to private S3 does not install them by itself; attaching them to the Glue or EMR job explicitly installs them for that evaluation workload. The package does not contain commercial production JARs, which require separate Yanbor LLC authorization and fulfillment.</p>
 <h3>Package layout</h3>
 <ul><li><code>install/</code>: platform-specific installer or packages, when applicable.</li><li><code>lib/</code>: DataAI JARs required by Spark-based integrations.</li><li><code>smoke-test/</code> or <code>nuget-smoke-test/</code>: executable local verification.</li><li><code>docs/</code>: complete function catalog and product-specific guidance.</li><li><code>samples/</code>: fictional evaluation inputs.</li><li><code>platform/</code>: platform-specific examples, notebooks, configuration, POMs, or container-review assets.</li><li><code>PACKAGE_CONTENTS.sha256</code>: SHA-256 for every other file in this ZIP.</li></ul>
         <section><h2>Local DataAI Library Smoke Test</h2>
